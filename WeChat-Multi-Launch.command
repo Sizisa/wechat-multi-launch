@@ -84,8 +84,8 @@ SOURCE_APP="/Applications/WeChat.app"
 SCRIPT_DIR="${0:A:h}"
 CUSTOM_ICON_DIR="$SCRIPT_DIR/wechat_icons"
 # Used when the script runs without the downloaded package, e.g. one-liner mode.
-REPO_ICON_ARCHIVE="https://github.com/yueshaosheng/wechat-multi-launch/archive/refs/heads/main.tar.gz"
-ICON_CACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/wechat-multi-launch"
+REPO_ICON_ARCHIVE="https://github.com/Sizisa/wechat-multi-launch/archive/refs/heads/main.tar.gz"
+ICON_CACHE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/Sizisa/wechat-multi-launch"
 # Icon files ship as wechat_<style>.icns; order here is the rotation order.
 ICON_STYLES=(flat classic minimal blue purple dark gradient)
 ICON_MODE="rotate"
