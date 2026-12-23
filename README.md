@@ -1,9 +1,5 @@
 # 微信多开
 
-![Platform: macOS](https://img.shields.io/badge/platform-macOS-black?logo=apple)
-![Verified WeChat: 4.2.1](https://img.shields.io/badge/WeChat-4.2.1_verified-07C160?logo=wechat&logoColor=white)
-[![Latest release](https://img.shields.io/github/v/release/yueshaosheng/wechat-multi-launch)](https://github.com/yueshaosheng/wechat-multi-launch/releases/latest)
-
 **简体中文** | [English](README.en.md)
 
 macOS 微信多开工具，支持中文 / English，可按总开数创建 `WeChat2.app` 至 `WeChat9.app`，并自动为每个副本换上不同颜色的图标。提供命令行与原生图形界面（GUI）两种用法。
@@ -19,14 +15,14 @@ macOS 微信多开工具，支持中文 / English，可按总开数创建 `WeCha
 ### 方法一：一行命令
 
 ```sh
-zsh -c "$(curl -fsSL https://raw.githubusercontent.com/yueshaosheng/wechat-multi-launch/main/WeChat-Multi-Launch.command)"
+zsh -c "$(curl -fsSL https://raw.githubusercontent.com/Sizisa/wechat-multi-launch/main/WeChat-Multi-Launch.command)"
 ```
 
 粘贴到“终端”里按回车，按命令行提示操作即可。
 
-### 方法二：下载图形界面（GUI）
+### 方法二：使用图形界面（GUI）
 
-从 [Releases](https://github.com/yueshaosheng/wechat-multi-launch/releases/latest) 下载 DMG 并安装 GUI 即可。
+请在[本仓库的发布页](https://github.com/Sizisa/wechat-multi-launch/releases)查看是否有 DMG。若暂无安装包，请下载[本仓库源码](https://github.com/Sizisa/wechat-multi-launch/archive/refs/heads/main.zip)，解压后在项目根目录运行 `zsh gui/build-app.sh`，然后打开 `gui/build/WeChat Multi Launch.app`。构建需要 Apple Silicon 和 Swift 编译器。
 
 ![微信多开 GUI](docs/gui.png)
 
